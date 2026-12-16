@@ -1,0 +1,21 @@
+package-lock.json
+  s_82776fc5701de8::t_5e762d2f0b8f49 3,9
+package.json
+  s_82776fc5701de8::t_a3789e8c15dc00 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "74ca7324df4c0264db70adedb2298f39832933a0",
+  "prompts": {},
+  "sessions": {
+    "s_82776fc5701de8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0098a698-1da6-4066-a2bf-3d68943e0f16",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Kasper Henriksson <kasper@mobal.io>"
+    }
+  }
+}
