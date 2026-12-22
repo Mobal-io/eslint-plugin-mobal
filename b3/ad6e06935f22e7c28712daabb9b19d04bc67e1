@@ -1,0 +1,21 @@
+package-lock.json
+  s_3c3ef93812315f::t_5879a345c259e4 3,9
+package.json
+  s_3c3ef93812315f::t_ee3ae6bfc92ce0 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b3ad6e06935f22e7c28712daabb9b19d04bc67e1",
+  "prompts": {},
+  "sessions": {
+    "s_3c3ef93812315f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d0f6c60-3986-4c2d-81e9-15516397f436",
+        "model": "unknown"
+      },
+      "human_author": "Kasper Henriksson <kasper@mobal.io>"
+    }
+  }
+}
